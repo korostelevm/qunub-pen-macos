@@ -38,6 +38,26 @@ This driver fixes that entirely, in userspace.
 
 Tested on Apple Silicon, recent macOS, in Krita.
 
+## Will this work with my monitor?
+
+This targets any touch/pen monitor whose stylus digitizer is an **ILITEK-2901**
+controller — USB vendor `0x056A`, product `0x0001`. Many inexpensive portable
+"OLED 4K touch monitor with stylus/pen" panels (sold as **Qunub** and various
+rebrands) use it.
+
+To check yours: **About This Mac → System Information → USB**, look for
+`ILITEK` — or run `make tools && ./hiddump` and confirm a `usagePage=13`
+digitizer. If your pen currently shows up on macOS as a plain mouse with no
+pressure, this is very likely your fix.
+
+**Symptoms this solves** (i.e. what you probably searched for):
+
+- pen / stylus acts like a mouse on macOS — no pressure sensitivity
+- touchscreen monitor stylus has no pressure or tilt in Krita / Photoshop on Mac
+- portable USB-C touch monitor pen works on Windows but not on Mac
+- generic / ILITEK / non-Wacom tablet pressure on macOS; a Wacom-driver alternative
+- pen draws while hovering / no clean pen-up-down on a Mac touch display
+
 ## Build
 
 ```sh
