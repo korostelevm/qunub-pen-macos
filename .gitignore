@@ -1,0 +1,15 @@
+# compiled binaries
+qunub-pen
+hiddump
+hidcapture
+eventmon
+vhidtest
+*.o
+*.dSYM/
+
+# capture / debug logs
+*.log
+capture.txt
+
+# per-user calibration
+*.cal
