@@ -8,6 +8,12 @@ a working side button, and finger multitouch.
 No kernel extension, no SIP changes, no special Apple entitlements. It reads the
 pen's raw HID reports and re-emits proper Core Graphics tablet events.
 
+> **Heads up — this is fully vibecoded.** It was built by iterating with an AI
+> against a single physical unit until the pen worked, and tested on exactly one
+> setup (one Qunub panel, Apple Silicon, recent macOS, Krita). Nothing is
+> guaranteed. It made *mine* work well enough that I stopped looking inside too
+> hard. Use at your own risk — read the source, and PRs/fixes are very welcome.
+
 ## Why this exists
 
 macOS has no built-in support for pen pressure from generic external touch
